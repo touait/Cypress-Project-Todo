@@ -1,0 +1,21 @@
+ https://github.com/qacart/cypress-project
+
+
+- npm init -y
+- npm install --save-dev cypress typescript
+
+
+- sous support cree file tsconfig.json 
+    {
+  "compilerOptions": {
+    "target": "es6",
+    "lib": ["es6", "dom"],
+    "sourceMap": true,
+    "types": ["cypress", "node"]
+  },
+  "include": ["**/*.ts"]
+}
+
+pluginalure bfromgithub :  https://github.com/Shelex/cypress-allure-plugin
+
+allure serve allure-results
